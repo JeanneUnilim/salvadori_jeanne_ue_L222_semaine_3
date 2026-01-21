@@ -27,8 +27,8 @@
                 </td>
                 <td>{{ article.content }}</td>
                 <td>
-                    <a href="{{ path('article_show', {'id': article.id}) }}">show</a>
-                    <a href="{{ path('article_edit', {'id': article.id}) }}">edit</a>
+                    <a class="btn btn-success btn-sm mb-2 w-75" href="{{ path('article_show', {'id': article.id}) }}">show</a>
+                    <a class="btn btn-primary btn-sm w-75" href="{{ path('article_edit', {'id': article.id}) }}">edit</a>
                 </td>
             </tr>
         {% else %}
@@ -39,5 +39,5 @@
         </tbody>
     </table>
 
-    <a href="{{ path('article_new') }}">Create new</a>
+    <a class="btn btn-primary" href="{{ path('article_new') }}">Create new</a>
 {% endblock %}
